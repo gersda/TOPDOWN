@@ -8,7 +8,7 @@ const config = {
   backgroundColor: "rgba(125, 181, 35, 1)",
   physics: {
     default: "arcade",
-    arcade: { debug: true }
+    arcade: { debug: false }
   },
   scale: {
     mode: Phaser.Scale.RESIZE,

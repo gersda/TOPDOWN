@@ -1,5 +1,6 @@
 import Phaser from "phaser";
 import Player from "./player.js";
+import { cameraSettings } from "./properties.js";
 
 export default class Scene extends Phaser.Scene {
   constructor() {
@@ -35,7 +36,7 @@ export default class Scene extends Phaser.Scene {
     this.physics.add.collider(this.player, this.block);
 
     // camera follows player
-    this.cameras.main.setZoom(0.8);
+    this.cameras.main.setZoom(cameraSettings.zoom);
     this.cameras.main.startFollow(this.player);
   }
 
